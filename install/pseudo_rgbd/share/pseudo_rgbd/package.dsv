@@ -1,0 +1,8 @@
+source;share/pseudo_rgbd/hook/cmake_prefix_path.ps1
+source;share/pseudo_rgbd/hook/cmake_prefix_path.dsv
+source;share/pseudo_rgbd/hook/cmake_prefix_path.sh
+source;share/pseudo_rgbd/local_setup.bash
+source;share/pseudo_rgbd/local_setup.dsv
+source;share/pseudo_rgbd/local_setup.ps1
+source;share/pseudo_rgbd/local_setup.sh
+source;share/pseudo_rgbd/local_setup.zsh

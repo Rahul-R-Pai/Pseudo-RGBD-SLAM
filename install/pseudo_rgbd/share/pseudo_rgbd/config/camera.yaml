@@ -1,0 +1,8 @@
+rgb_camera_publisher:
+  ros__parameters:
+    camera_type: "usb" #usb/ip
+    camera_id: 0
+    camera_url: "192.168.1.5:4747"
+    fps: 30
+    frame_id: "camera_link"
+    topic_name: "/camera/rgb/image_raw"
